@@ -398,3 +398,7 @@ FodyWeavers.xsd
 *.sln.iml
 
 .vscode
+
+# Local settings (copy .env.example to .env)
+.env
+!.env.example
